@@ -1,0 +1,3 @@
+intervalo=3
+hora_ativacao=480
+hora_desativacao=1320

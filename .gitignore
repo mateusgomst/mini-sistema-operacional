@@ -1,0 +1,17 @@
+# Ignora executáveis e binários
+/bin/
+*.o
+*.out
+*.exe
+
+# Ignora arquivos de log e temporários
+/data/sistema.log
+
+# Ignora arquivos de backup e temporários do editor
+*~
+*.swp
+*.bak
+
+# Ignora arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
